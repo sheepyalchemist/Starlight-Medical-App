@@ -1,8 +1,8 @@
 # Starlight Medical - Hospital Management System (In Progress)
 
 A comprehensive hospital management system. The project includes full Software Requirements Specifications (SRS), Entity Relationship Diagrams (ERD), Relational Database Models, and a custom-designed UI built in WinForms.
-
-This Windows Forms desktop application built with VB.NET / C# and .NET. It is currently in active development as part of my Software Engineering Diploma at UTT. 
+  This Windows Forms desktop application built with VB.NET / C# and .NET. It is currently in active development as part of my Software Engineering Diploma at UTT. 
+  All custom UI assets, including the Starlight Medical logo, the homepage character illustration, and the background graphics, were designed and illustrated from scratch by me using Clip Studio Paint.
 
 ##  Current Status: Work in Progress
 *    **Completed:** Custom UI design, Login/Signup pages with validation and password toggles, Homepage navigation.
